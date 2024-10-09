@@ -17,5 +17,11 @@
 A pull mechanism is used to get current reading from sensors. The pull is initiated by the Bluetooth connected device. All sensor readings are exposed as one  Bluetooth service.</p>
 
 
+## Goal
+
+<p>Provide an easy to use experience for IoT solution development companies.  Using <b>OTAinfo</b>, companies can reduce porting time for new devices from months to minutes.</p>
+
+
+
 
 
