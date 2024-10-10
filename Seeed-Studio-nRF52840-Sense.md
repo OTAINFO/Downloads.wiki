@@ -34,4 +34,28 @@ A pull mechanism is used to get current reading from sensors. The pull is initia
 |CMakeLists.txt|Sample to demonstrate how to include the OTAinfo file(s)|
 |prj.conf|Working sample provided|
 |sample.yaml|Working sample provided|
+
+## Environment
+
+### Zephyr
+Version file
+
+>`VERSION_MAJOR = 3`
+>
+>`VERSION_MINOR = 6`
+>
+>`PATCHLEVEL = 99`
+>
+>`VERSION_TWEAK = 0`
+>
+>`EXTRAVERSION =`
  
+### Commit
+
+>`commit 859cc2f1feec93132e06753278be02889418333f (HEAD -> main, origin/main, origin/HEAD)
+>
+>Author: Johann Fischer <johann.fischer@nordicsemi.no>
+>
+>Date:   Mon Dec 4 11:43:29 2023 +0100 
+Or  later`
+
