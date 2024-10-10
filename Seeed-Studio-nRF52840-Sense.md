@@ -1,7 +1,4 @@
-![](![](https://cdn.prod.website-files.com/5ebe0fa301e077b15a3f27f2/5ec925d8e3e7afad63b6b937_logo_wo_tagline-removebg-preview%20(1)-p-500.png)
-)
-
-# OTAinfo
+![](https://cdn.prod.website-files.com/5ebe0fa301e077b15a3f27f2/5ec925d8e3e7afad63b6b937_logo_wo_tagline-removebg-preview%20(1)-p-500.png)
 ## Deployment and Use OTAinfo HAL Document
 
  <b>Not to be used in  production</b>
@@ -64,3 +61,11 @@ Or  later`
 ### West
 
 >`West version: v1.2.0 or later`
+
+
+### Character Encoding
+
+>`UTF-8`
+>
+>_Note:UTF-8 format must be used on all receivers._
+
