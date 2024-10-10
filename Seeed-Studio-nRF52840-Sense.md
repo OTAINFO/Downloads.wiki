@@ -115,3 +115,6 @@ The build will generate a **_zephyr.uf2_** file in **build/zephyr/** folder.
 * Use a serial monitor (from IDE or independent application) to connect to the USB port where the XIAO nRF52840 is connected. It should display a message confirming the service has started.
 
 ![](https://github.com/OTAINFO/Downloads/blob/main/images/Seeed_Studio_Message_Display.png)
+
+* The Bluetooth client can connect, and data from the sensors is fetched on demand.
+* Use the nRF Connect mobile app to fetch data from the XIAO nRF52840.
