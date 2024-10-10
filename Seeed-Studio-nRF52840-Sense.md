@@ -127,20 +127,11 @@ The build will generate a **_zephyr.uf2_** file in **build/zephyr/** folder.
 
 <img src="https://github.com/OTAINFO/Downloads/blob/main/images/nRF_Connect-iPhone-App-Store.png" alt="." width="300" height="350">
 
+> _Install the app on your cell phone._
 
 >2. Open the app; the scanner will detect nearby Bluetooth devices.
 >3. Connect with OTAinfo999.
 >4. To view the data, you may need to change the format to UTF-8.
-
-
-
-
-<img src="https://github.com/OTAINFO/Downloads/blob/main/images/nRF_Connect-iPhone-App-Store.png" alt="." width="300" height="350">
-
-
-_Install the app on your cell phone._
-
-
 
 
 On opening the app, the scanner will pick up nearby Bluetooth devices. Connect with OTAinfo999. 
