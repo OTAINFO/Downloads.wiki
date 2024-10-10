@@ -23,7 +23,15 @@ A pull mechanism is used to get current reading from sensors. The pull is initia
 
 <p>Provide an easy to use experience for IoT solution development companies.  Using <b>OTAinfo</b>, companies can reduce porting time for new devices from months to minutes.</p>
 
+## Contents of Package
 
-
-
-
+|File|Description|
+|----|-----------|
+|Seeed_studio_xiao_nRF52840_sense.zip|Contains the HAL -required  object and configuration files.|
+|main.c|Sample code to learn how to use OTAinfo HAL|
+|hal_02_seed_studio_xiao_nrf52840_sense.c.obj|Object file that needs to be linked during build process|
+|hal_02_seed_studio_xiao_nrf52840_sense.h|HAL  header file|
+|CMakeLists.txt|Sample to demonstrate how to include the OTAinfo file(s)|
+|prj.conf|Working sample provided|
+|sample.yaml|Working sample provided|
+ 
