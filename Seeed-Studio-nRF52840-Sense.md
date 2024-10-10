@@ -81,4 +81,4 @@ Follow the installation instructions on the Zephyr [Installation page](https://d
 
 The HAL can be downloaded as a zip file: [OTAInfo_seeed_Studio_XIAO_nRF52840_Sense.zip.](https://github.com/OTAINFO/Downloads/blob/main/Zephyr/Seeed_Studio/XIAO_nRF52840_sense/OTAinfo_Seeed_Studio_XIAO_nRF52840_Sense.zip)
 Click the download button on the provided link.
-
+![](https://github.com/OTAINFO/Downloads/blob/main/images/Seeed_Studio_Download_help.png)
