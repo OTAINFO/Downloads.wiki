@@ -82,3 +82,19 @@ Follow the installation instructions on the Zephyr [Installation page](https://d
 The HAL can be downloaded as a zip file: [OTAInfo_seeed_Studio_XIAO_nRF52840_Sense.zip.](https://github.com/OTAINFO/Downloads/blob/main/Zephyr/Seeed_Studio/XIAO_nRF52840_sense/OTAinfo_Seeed_Studio_XIAO_nRF52840_Sense.zip)
 Click the download button on the provided link.
 ![](https://github.com/OTAINFO/Downloads/blob/main/images/Seeed_Studio_Download_help.png)
+
+## Where do I compile and deploy?
+
+>`Unzip the folder to extract the OTAinfo-02-001 directory (complete contents shown in Appendix B).`
+>
+>`Copy this folder inside Zephyr (it can be placed as a sibling to the samples folder in the Zephyr deployment).`
+>
+>`If necessary, you can rename OTAinfo-02-001.`
+
+### From the CLI inside Zephyr, run:
+
+>`west build -b xiao_ble/nrf52840/sense [folder name | OTAinfo-02-001]`
+
+**The build will generate a zephyr.uf2 file at build/zephyr/.**
+
+### To Deploy:
