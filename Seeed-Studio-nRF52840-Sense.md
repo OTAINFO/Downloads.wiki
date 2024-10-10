@@ -122,7 +122,11 @@ The build will generate a **_zephyr.uf2_** file in **build/zephyr/** folder.
 
 ## Instructions for nRF Connect
 
->1. Install the app on your mobile device.
+>1. Install the app on your mobile device (iPhone is used for this demo).
 >2. Open the app; the scanner will detect nearby Bluetooth devices.
 >3. Connect with OTAinfo999.
 >4. To view the data, you may need to change the format to UTF-8.
+
+![](https://github.com/OTAINFO/Downloads/blob/main/images/nRF_Connect-iPhone-App-Store.png)
+
+_Install the app on your cell phone._
