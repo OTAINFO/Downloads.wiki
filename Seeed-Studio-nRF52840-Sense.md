@@ -1,4 +1,5 @@
-![](base-octocat.svg)
+![](![](https://cdn.prod.website-files.com/5ebe0fa301e077b15a3f27f2/5ec925d8e3e7afad63b6b937_logo_wo_tagline-removebg-preview%20(1)-p-500.png)
+)
 
 # OTAinfo
 ## Deployment and Use OTAinfo HAL Document
@@ -59,3 +60,7 @@ Version file
 >Date:   Mon Dec 4 11:43:29 2023 +0100 
 Or  later`
 
+
+### West
+
+>`West version: v1.2.0 or later`
