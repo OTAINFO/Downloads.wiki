@@ -118,3 +118,11 @@ The build will generate a **_zephyr.uf2_** file in **build/zephyr/** folder.
 
 * The Bluetooth client can connect, and data from the sensors is fetched on demand.
 * Use the nRF Connect mobile app to fetch data from the XIAO nRF52840.
+
+
+## Instructions for nRF Connect
+
+>1. Install the app on your mobile device.
+>2. Open the app; the scanner will detect nearby Bluetooth devices.
+>3. Connect with OTAinfo999.
+>4. To view the data, you may need to change the format to UTF-8.
