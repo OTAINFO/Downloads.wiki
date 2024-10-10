@@ -133,4 +133,4 @@ _Install the app on your cell phone._
 
 On opening the app, the scanner will pick up nearby Bluetooth devices. Connect with OTAinfo999. 
 
-
+![](https://github.com/OTAINFO/Downloads/blob/main/images/nRF_App_BT_scan_list_page.png)
