@@ -1,3 +1,5 @@
+![](base-octocat.svg)
+
 # OTAinfo
 ## Deployment and Use OTAinfo HAL Document
 
