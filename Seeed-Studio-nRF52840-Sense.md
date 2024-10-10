@@ -1,4 +1,4 @@
-![](https://cdn.prod.website-files.com/5ebe0fa301e077b15a3f27f2/5ec925d8e3e7afad63b6b937_logo_wo_tagline-removebg-preview%20(1)-p-500.png)
+![](https://github.com/OTAINFO/Downloads/blob/main/images/OTAinfo_logo_wo_taglines.png)
 ## Deployment and Use OTAinfo HAL Document
 
  <b>Not to be used in  production</b>
