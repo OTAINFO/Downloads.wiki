@@ -136,3 +136,12 @@ On opening the app, the scanner will pick up nearby Bluetooth devices. Connect w
 ![](https://github.com/OTAINFO/Downloads/blob/main/images/nRF_App_BT_scan_list_page.png)
 
 _To view the data, the user might have to change the format to UTF-8. Watch the [video](https://youtube.com/shorts/mQuHjfsq3bg?feature=share) for better understnading._
+
+
+![](https://github.com/OTAINFO/Downloads/blob/main/images/nRF_App_operations_help.png)
+
+### Appendix A
+
+CMakeLists.txt
+
+![](https://github.com/OTAINFO/Downloads/blob/main/images/CMakeLists.txt_.png)
