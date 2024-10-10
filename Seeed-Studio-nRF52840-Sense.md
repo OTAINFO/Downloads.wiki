@@ -1,10 +1,11 @@
-![](https://github.com/OTAINFO/Downloads/blob/main/images/OTAinfo_logo_wo_taglines.png)
+
+<img src="https://github.com/OTAINFO/Downloads/blob/main/images/OTAinfo_logo_wo_taglines.png" alt="Image description" width="200" height="150">
+
 ## Deployment and Use OTAinfo HAL Document
 
  <b>Not to be used in  production</b>
  <p>Version 1.0.3</p>
  <p>Published: 23st September 2024   Expires: 31st October, 2025</p>
-
 
 
 ## Scope
@@ -123,22 +124,36 @@ The build will generate a **_zephyr.uf2_** file in **build/zephyr/** folder.
 ## Instructions for nRF Connect
 
 >1. Install the app on your mobile device (iPhone is used for this demo).
+
+<img src="https://github.com/OTAINFO/Downloads/blob/main/images/nRF_Connect-iPhone-App-Store.png" alt="." width="300" height="350">
+
+
 >2. Open the app; the scanner will detect nearby Bluetooth devices.
 >3. Connect with OTAinfo999.
 >4. To view the data, you may need to change the format to UTF-8.
 
-![](https://github.com/OTAINFO/Downloads/blob/main/images/nRF_Connect-iPhone-App-Store.png)
+
+
+
+<img src="https://github.com/OTAINFO/Downloads/blob/main/images/nRF_Connect-iPhone-App-Store.png" alt="." width="300" height="350">
+
 
 _Install the app on your cell phone._
 
+
+
+
 On opening the app, the scanner will pick up nearby Bluetooth devices. Connect with OTAinfo999. 
 
-![](https://github.com/OTAINFO/Downloads/blob/main/images/nRF_App_BT_scan_list_page.png)
+
+<img src="https://github.com/OTAINFO/Downloads/blob/main/images/nRF_App_BT_scan_list_page.png" alt="Image description" width="300" height="500">
 
 _To view the data, the user might have to change the format to UTF-8. Watch the [video](https://youtube.com/shorts/mQuHjfsq3bg?feature=share) for better understnading._
 
 
-![](https://github.com/OTAINFO/Downloads/blob/main/images/nRF_App_operations_help.png)
+
+
+<img src="https://github.com/OTAINFO/Downloads/blob/main/images/nRF_App_operations_help.png" width="500" height="500">
 
 
 ### Appendix A
