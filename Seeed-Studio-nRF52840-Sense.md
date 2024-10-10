@@ -95,6 +95,16 @@ Click the download button on the provided link.
 
 >`west build -b xiao_ble/nrf52840/sense [folder name | OTAinfo-02-001]`
 
-**The build will generate a zephyr.uf2 file at build/zephyr/.**
+The build will generate a **_zephyr.uf2_** file in **build/zephyr/** folder.
 
 ### To Deploy:
+
+>1. Plug the XIAO nRF52840 board into the computer.
+>
+>2. Double-click the RST button to set the device into UF2 bootloader mode.
+>
+>3. [On Mac]Open the Finder window; the XIAO nRF52840 will show up as a USB drive. 
+>
+>4. Drag and drop the **_zephyr.uf2_** file onto this drive.
+>
+>5. The XIAO nRF52840 will deploy and reset. Deployment is **complete**.
