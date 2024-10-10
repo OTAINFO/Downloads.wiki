@@ -50,11 +50,11 @@ Version file
  
 ### Commit
 
->`commit 859cc2f1feec93132e06753278be02889418333f (HEAD -> main, origin/main, origin/HEAD)
+>`commit 859cc2f1feec93132e06753278be02889418333f (HEAD -> main, origin/main, origin/HEAD)`
 >
->Author: Johann Fischer <johann.fischer@nordicsemi.no>
+>`Author: Johann Fischer <johann.fischer@nordicsemi.no>`
 >
->Date:   Mon Dec 4 11:43:29 2023 +0100 
+>`Date:   Mon Dec 4 11:43:29 2023 +0100 
 Or  later`
 
 
