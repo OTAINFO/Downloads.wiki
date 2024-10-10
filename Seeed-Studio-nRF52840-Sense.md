@@ -108,3 +108,10 @@ The build will generate a **_zephyr.uf2_** file in **build/zephyr/** folder.
 >4. Drag and drop the **_zephyr.uf2_** file onto this drive.
 >
 >5. The XIAO nRF52840 will deploy and reset. Deployment is **complete**.
+
+
+## How do I know service has started?
+
+* Use a serial monitor (from IDE or independent application) to connect to the USB port where the XIAO nRF52840 is connected. It should display a message confirming the service has started.
+
+![](https://github.com/OTAINFO/Downloads/blob/main/images/Seeed_Studio_Message_Display.png)
