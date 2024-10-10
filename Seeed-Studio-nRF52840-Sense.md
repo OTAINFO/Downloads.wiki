@@ -140,8 +140,14 @@ _To view the data, the user might have to change the format to UTF-8. Watch the 
 
 ![](https://github.com/OTAINFO/Downloads/blob/main/images/nRF_App_operations_help.png)
 
+
 ### Appendix A
 
 CMakeLists.txt
 
 ![](https://github.com/OTAINFO/Downloads/blob/main/images/CMakeLists.txt_.png)
+
+
+### Appendix B
+
+![](https://github.com/OTAINFO/Downloads/blob/main/images/Seeed_Studio_project_directory_structure.png)
