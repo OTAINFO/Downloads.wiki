@@ -159,4 +159,4 @@ CMakeLists.txt
 ![](https://github.com/OTAINFO/Downloads/blob/main/images/Seeed_Studio_project_directory_structure.png)
 
 
-Contact us on [slack](https://join.slack.com/t/hal-fpo6396/shared_invite/zt-2swttq21s-IBozsESCoDnMt2N3QYRKRg)
+<b>Contact us on [slack](https://join.slack.com/t/hal-fpo6396/shared_invite/zt-2swttq21s-IBozsESCoDnMt2N3QYRKRg) id you have any questions.</b>
