@@ -6,10 +6,11 @@
  <b>Not to be used in  production</b>
  <p>Version 1.0.3</p>
  <p>Published: 23rd September 2024   Expires: 31st October, 2025</p>
-
+ <p>For production version contact us on akshay@otainfo.com</p>
 
 ## Scope
-<p>The document is for the non production version of OTAinfo HAL (Hardware Abstraction Layer) for Seeed Studio XIAO nRF52840 Sense on Zephyr. For production level version <b>Contact us on [slack](https://join.slack.com/t/hal-fpo6396/shared_invite/zt-2swttq21s-IBozsESCoDnMt2N3QYRKRg) or email us: akshay@otainfo.com </b>. OTAinfo HAL will abstract:
+<p>The document is for the non production version of OTAinfo HAL (Hardware Abstraction Layer) for Seeed Studio XIAO nRF52840 Sense on Zephyr. OTAinfo HAL will abstract:
+
 
 (a) Sensors: Gyroscope, Accelerometer & Temperature sensor and
 
