@@ -5,7 +5,7 @@
 
  <b>Not to be used in  production</b>
  <p>Version 1.0.3</p>
- <p>Published: 23st September 2024   Expires: 31st October, 2025</p>
+ <p>Published: 23rd September 2024   Expires: 31st October, 2025</p>
 
 
 ## Scope
