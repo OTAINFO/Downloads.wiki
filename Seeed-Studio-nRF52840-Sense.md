@@ -9,7 +9,7 @@
 
 
 ## Scope
-<p>The document is for the non production version of OTAinfo HAL (Hardware Abstraction Layer) for Seeed Studio XIAO nRF52840 Sense on Zephyr. OTAinfo HAL will abstract:
+<p>The document is for the non production version of OTAinfo HAL (Hardware Abstraction Layer) for Seeed Studio XIAO nRF52840 Sense on Zephyr. For production level version <b>Contact us on [slack](https://join.slack.com/t/hal-fpo6396/shared_invite/zt-2swttq21s-IBozsESCoDnMt2N3QYRKRg) or email us: akshay@otainfo.com </b>. OTAinfo HAL will abstract:
 
 (a) Sensors: Gyroscope, Accelerometer & Temperature sensor and
 
